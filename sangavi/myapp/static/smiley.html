@@ -1,0 +1,50 @@
+<html>
+<head>
+    <title>Canvas</title>
+</head>
+<body>
+
+<canvas id="outerCanvas" width="400" height="300"
+        style="border:2px solid black;">
+
+    
+
+</canvas>
+
+<script>
+    var canvas = document.getElementById("outerCanvas");
+    var ctx = canvas.getContext("2d");
+
+    //  canvas background
+    ctx.fillStyle = "lightblue";
+    ctx.fillRect(0, 0, 400, 300);
+
+    // Smiley face
+    ctx.beginPath();
+    ctx.arc(200, 120, 50, 0, 2 * Math.PI);
+    ctx.fillStyle = "yellow";
+    ctx.fill();
+    ctx.stroke();
+
+    // Eyes
+    ctx.beginPath();
+    ctx.arc(185, 105, 5, 0, 2 * Math.PI);
+    ctx.arc(215, 105, 5, 0, 2 * Math.PI);
+    ctx.fillStyle = "black";
+    ctx.fill();
+
+    // Smile
+    ctx.beginPath();
+    ctx.arc(200, 120, 25, 0, Math.PI);
+    ctx.stroke();
+
+    // Name at bottom
+    ctx.font = "20px Arial";
+    ctx.fillStyle = "black";
+    ctx.textAlign = "center";
+    ctx.fillText("A.Sangavi 26017697", 200, 260);
+
+</script>
+
+</body>
+</html>
